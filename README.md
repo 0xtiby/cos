@@ -1,3 +1,14 @@
+> 🗄️ **Projet archivé** — Ce dépôt n'est plus maintenu, conservé à titre de référence. Dernière activité : voir l'historique git.
+
+# COS — Claude Operating System
+
+> COS (Claude Operating System) est un système de configuration partageable pour Claude Code. Il structure un espace de travail en commands personnalisées, agents spécialisés, mémoires persistantes, idées et fichiers projet, afin que Claude conserve le contexte entre les sessions. Ce projet est désormais archivé : il a servi de base d'expérimentation avant d'être remplacé par TStack. Les commands et agents restent librement réutilisables.
+
+
+---
+
+## Documentation d'origine
+
 # 🧠 COS - Claude Operating System
 
 A shareable workspace configuration system for Claude Code that organizes your development workflow with commands, agents, memories, ideas, and projects.
